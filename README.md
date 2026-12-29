@@ -11,11 +11,11 @@
 
 - 💬 Ask me about **Sql,Python,power Bi and Excel**
 
-- 📫 How to reach me **monsour.adeboye@datacy.cloud**
+- 📫 How to reach me **monsouradeboye77@gmail.com**
 
-- 📄 Know about my experiences [monsour.adeboye@datacy.cloud](monsour.adeboye@datacy.cloud)
+- 📄 Know about my experiences [monsou
 
-- ⚡ Fun fact **Ambitious**
+- ⚡ Fun fact **Ambitious***Technical**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
