@@ -13,7 +13,7 @@
 
 - 📫 How to reach me **monsouradeboye77@gmail.com**
 
-- 📄 Know about my experiences [monsou
+- 📄 Know about my experiences [Change & Communications Insights: Baseline Setting (IPRs/KPIs), Audience/Sentiment Gap Analysis, Strategic Storytelling, Digital Channel Insights, Workshop Facilitation, Stakeholder Engagement • Data Analysis & Visualization: Power BI, Business Analytics, KPI Forecasting, Data Interpretation, Statistical Analysis • Databases & Querying: MSSQL, PostgreSQL, Data Warehousing, Data Retrieval • Programming & Tools: SQL, Excel, Python (Pandas, Matplotlib, PySpark) ]
 
 - ⚡ Fun fact **Ambitious***Technical**
 
