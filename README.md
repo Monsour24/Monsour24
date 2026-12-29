@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning **Nlp**
 
-- 💬 Ask me about **Sql,Python,power Bi and Excel**
+- 💬 Ask me about **Sql,Python,Power Bi and Excel**
 
 - 📫 How to reach me **monsouradeboye77@gmail.com**
 
